@@ -31,4 +31,4 @@ I build and evaluate AI systems for tasks where the answer needs to be grounded 
 - **Amazon Robotics · Software Engineering** — Worked on robotic storage and tote scheduling, AWS workflows, and CloudWatch observability for operational debugging.
 - **Walmart Global Tech · Data Science** — Built retail analytics workflows with Python, Spark, and BigQuery, and delivered model outputs through APIs used by analysts.
 
-**Education** · M.S. in Information Technology and Management, UT Dallas · B.E. (Hons.) in Mechanical Engineering and M.Sc. (Hons.) in Biological Sciences, BITS Pilani
+**Education** · M.S. in Computer Science, University of Texas · Graduate Certificate in Applied Machine Learning · Dual degree (M.Sc. and B.E.), BITS Pilani
