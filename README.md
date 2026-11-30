@@ -12,6 +12,9 @@ I build and evaluate AI systems for tasks where the answer needs to be grounded 
 
 | Project | What to look for |
 | :--- | :--- |
+| **[Evidence Fusion](https://github.com/adityapakala/evidence-fusion)** | Compares rule-based text and RGB evidence controls on 72 synthetic fixtures. |
+| **[Byte BPE](https://github.com/adityapakala/byte-bpe)** | Measures byte-pair tokenization efficiency under domain shift. |
+| **[RL Exploration](https://github.com/adityapakala/rl-exploration)** | Compares Q-learning exploration schedules over 32 seeds. |
 | **[Tiny Post-Training](https://github.com/adityapakala/tiny-posttraining)** · Language modeling | Runs next-token pretraining, supervised fine-tuning, and DPO on a CPU, with held-out metrics after each stage. |
 | **[Tool Policy Evals](https://github.com/adityapakala/tool-policy-evals)** · AI security | Tests tenant isolation, request origin, and approval requirements for simulated model-assisted tool calls. |
 | **[Confidence Calibration](https://github.com/adityapakala/confidence-calibration)** · Model evaluation | Measures held-out probability calibration and the tradeoff between coverage and error when a classifier abstains. |
