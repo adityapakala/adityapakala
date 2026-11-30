@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Aditya Pakala</h1>
+<p align="center"><strong>Applied Scientist at Amazon · LLM evaluation, AI agents, and ML systems</strong></p>
+<p align="center">
+  <a href="#selected-projects">Selected projects</a> ·
+  <a href="#engineering-experience">Engineering experience</a> ·
+  <a href="https://adityapakala.github.io/">Portfolio</a>
+</p>
 
-<!--
-**adityapakala/adityapakala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and evaluate AI systems for tasks where the answer needs to be grounded in evidence, from diagnosing failures in distributed systems to verifying claims against text and images. My work spans evaluation datasets, model experiments, backend services, and production observability.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What to look for |
+| :--- | :--- |
+| **[FACTIFY3M](https://aclanthology.org/2023.emnlp-main.945/)** · EMNLP 2023 | Co-authored a multimodal fact-verification benchmark with roughly 3 million samples. It pairs claims with images, synthetic paraphrases, and adversarial stories, and uses who, what, when, where, and why questions to make verification more interpretable. |
+| **[Retrieval-Augmented Question Answering](https://github.com/adityapakala/MedMitra-AI---Engineering-Assessment)** · Python, FAISS, T5 | A prototype that retrieves passages with FAISS, generates answers with fine-tuned T5, and exposes inference through Flask. Includes BLEU and ROUGE evaluation. |
+| **[Predictive Maintenance for Turbofan Engines](https://doi.org/10.1007/978-981-97-7150-9_19)** · Springer, 2025 | Co-authored a study on equipment failure prediction using NASA C-MAPSS data. Applied SHAP to identify the sensor signals that contributed most to the model’s predictions. |
+| **[Interpretable Neural Network for Cardiovascular Risk](https://github.com/adityapakala/cardio_vascular_disease_detection_Applied_Deep_Learning)** · TensorFlow, SHAP | UT Dallas coursework covering training, held-out evaluation, and feature attribution on a public tabular dataset. The team’s model achieved 74% test accuracy. |
+
+## Engineering experience
+
+- **Amazon · Applied Science** — Build LLM evaluation and guardrails for agent-assisted root-cause analysis, with an emphasis on false positives, evidence grounding, and failure diagnosis.
+- **Amazon Robotics · Software Engineering** — Worked on robotic storage and tote scheduling, AWS workflows, and CloudWatch observability for operational debugging.
+- **Walmart Global Tech · Data Science** — Built retail analytics workflows with Python, Spark, and BigQuery, and delivered model outputs through APIs used by analysts.
+
+**Education** · M.S. in Information Technology and Management, UT Dallas · B.E. (Hons.) in Mechanical Engineering and M.Sc. (Hons.) in Biological Sciences, BITS Pilani
