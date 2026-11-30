@@ -12,6 +12,8 @@ I build and evaluate AI systems for tasks where the answer needs to be grounded 
 
 | Project | What to look for |
 | :--- | :--- |
+| **[Tiny Post-Training](https://github.com/adityapakala/tiny-posttraining)** · Language modeling | Runs next-token pretraining, supervised fine-tuning, and DPO on a CPU, with held-out metrics after each stage. |
+| **[Tool Policy Evals](https://github.com/adityapakala/tool-policy-evals)** · AI security | Tests tenant isolation, request origin, and approval requirements for simulated model-assisted tool calls. |
 | **[Trace Eval](https://github.com/adityapakala/trace-eval)** · Python, evaluation | Scores root-cause predictions on synthetic service traces, including evidence citations, abstentions, and per-case failures. |
 | **[Retrieval Lab](https://github.com/adityapakala/retrieval-lab)** · Python, information retrieval | Compares BM25 and token overlap with Recall@k, mean reciprocal rank, and results for unsupported queries. |
 | **[FACTIFY3M](https://aclanthology.org/2023.emnlp-main.945/)** · EMNLP 2023 | Co-authored a multimodal fact-verification benchmark with roughly 3 million samples. It pairs claims with images, synthetic paraphrases, and adversarial stories, and uses who, what, when, where, and why questions to make verification more interpretable. |
