@@ -12,6 +12,8 @@ I build and evaluate AI systems for tasks where the answer needs to be grounded 
 
 | Project | What to look for |
 | :--- | :--- |
+| **[Trace Eval](https://github.com/adityapakala/trace-eval)** · Python, evaluation | Scores root-cause predictions on synthetic service traces, including evidence citations, abstentions, and per-case failures. |
+| **[Retrieval Lab](https://github.com/adityapakala/retrieval-lab)** · Python, information retrieval | Compares BM25 and token overlap with Recall@k, mean reciprocal rank, and results for unsupported queries. |
 | **[FACTIFY3M](https://aclanthology.org/2023.emnlp-main.945/)** · EMNLP 2023 | Co-authored a multimodal fact-verification benchmark with roughly 3 million samples. It pairs claims with images, synthetic paraphrases, and adversarial stories, and uses who, what, when, where, and why questions to make verification more interpretable. |
 | **[Retrieval-Augmented Question Answering](https://github.com/adityapakala/MedMitra-AI---Engineering-Assessment)** · Python, FAISS, T5 | A prototype that retrieves passages with FAISS, generates answers with fine-tuned T5, and exposes inference through Flask. Includes BLEU and ROUGE evaluation. |
 | **[Predictive Maintenance for Turbofan Engines](https://doi.org/10.1007/978-981-97-7150-9_19)** · Springer, 2025 | Co-authored a study on equipment failure prediction using NASA C-MAPSS data. Applied SHAP to identify the sensor signals that contributed most to the model’s predictions. |
