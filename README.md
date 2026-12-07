@@ -12,6 +12,7 @@ I build and evaluate AI systems for tasks where the answer needs to be grounded 
 
 | Project | What to look for |
 | :--- | :--- |
+| **[Voice Agent Evals](https://github.com/adityapakala/adityapakala/tree/main/speech-ai/voice-agent-evals)** · Conversational AI | Offline evaluation baseline for multi-turn context, validated tool calls, session isolation and structured traces. |
 | **[Evidence Fusion](https://github.com/adityapakala/evidence-fusion)** | Compares rule-based text and RGB evidence controls on 72 synthetic fixtures. |
 | **[Byte BPE](https://github.com/adityapakala/byte-bpe)** | Measures byte-pair tokenization efficiency under domain shift. |
 | **[RL Exploration](https://github.com/adityapakala/rl-exploration)** | Compares Q-learning exploration schedules over 32 seeds. |
